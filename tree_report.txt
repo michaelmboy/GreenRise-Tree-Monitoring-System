@@ -1,0 +1,15 @@
+
+GREENRISE CBO
+TREE MONITORING REPORT
+================================
+
+Project: Sensi Ward Tree Growing Initiative
+
+Total trees planted: 550
+Total trees surviving: 471
+Total trees dead: 79
+Overall survival rate: 85.64%
+
+================================
+Generated automatically from Excel
+GreenRise Tree Monitoring System
