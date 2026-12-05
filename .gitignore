@@ -2,3 +2,8 @@
 ~$*.xlsx
 *.code-workspace
 *~
+.streamlit/secrets.toml
+app_backup.py
+*.xlsx
+*.xlsx
+*.xlsx
